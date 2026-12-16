@@ -42,8 +42,6 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <p align="center"><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</p>
 
-<p align="right"><a href="#public-projects"><b>See more projects (22) →</b></a></p>
-
 ---
 
 <details>
@@ -60,8 +58,6 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 | **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
 
 </details>
-
-<a id="public-projects"></a>
 
 <details>
 <summary><strong>Open Source & Public Projects (22)</strong> — click to expand</summary>
