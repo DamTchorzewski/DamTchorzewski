@@ -22,39 +22,49 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DamTchorzewski/browser-screen-recorder"><img src="img/work/framecraft.webp" alt="FrameCraft: Browser video studio" width="100%"></a>
-      <br><br>
-      <strong>FrameCraft</strong> — <em>Browser video studio</em><br>
-      Records the screen and turns it into a polished demo with auto-zoom and blur, encoded locally with WebCodecs, so nothing is uploaded.<br><br>
-      <code>TypeScript</code> <code>Vue 3</code> <code>WebCodecs</code> <code>WebGL2</code> <code>PWA</code><br>
-      <a href="https://framecraft.damreboot.pl">Live</a> · <a href="https://github.com/DamTchorzewski/browser-screen-recorder">Repo</a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DamTchorzewski/browser-screen-recorder"><img src="img/work/framecraft.webp" alt="FrameCraft: Browser video studio" width="100%"></a><br>
+      <strong>FrameCraft</strong> · <sub>Browser video studio</sub><br>
+      <sub>Screen recordings with auto-zoom and blur, encoded locally.</sub><br>
+      <sub><code>Vue 3</code> <code>TypeScript</code> <code>WebCodecs</code></sub><br>
+      <sub><a href="https://framecraft.damreboot.pl">Live</a> · <a href="https://github.com/DamTchorzewski/browser-screen-recorder">Repo</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DamTchorzewski/user-management-dashboard"><img src="img/work/rolegate.webp" alt="Rolegate: Self-hosted identity & access" width="100%"></a>
-      <br><br>
-      <strong>Rolegate</strong> — <em>Self-hosted identity & access</em><br>
-      Gives your apps users, roles and invitations with server-side RBAC, passkeys, TOTP, API keys and an audit log of every change.<br><br>
-      <code>TypeScript</code> <code>NestJS</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code><br>
-      <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Deploy</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard">Repo</a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DamTchorzewski/user-management-dashboard"><img src="img/work/rolegate.webp" alt="Rolegate: Identity & access" width="100%"></a><br>
+      <strong>Rolegate</strong> · <sub>Identity & access</sub><br>
+      <sub>Self-hosted users, roles, passkeys and an audit log.</sub><br>
+      <sub><code>NestJS</code> <code>React</code> <code>PostgreSQL</code></sub><br>
+      <sub><a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Deploy</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard">Repo</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault"><img src="img/work/ownledger.webp" alt="OwnLedger: Documents & local AI" width="100%"></a><br>
+      <strong>OwnLedger</strong> · <sub>Documents & local AI</sub><br>
+      <sub>Receipts to searchable records with OCR and local AI.</sub><br>
+      <sub><code>Spring Boot</code> <code>Vue 3</code> <code>PostgreSQL</code></sub><br>
+      <sub><a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">Deploy</a> · <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault">Repo</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault"><img src="img/work/ownledger.webp" alt="OwnLedger: Self-hosted documents & AI" width="100%"></a>
-      <br><br>
-      <strong>OwnLedger</strong> — <em>Self-hosted documents & AI</em><br>
-      Turns receipt photos into searchable records with OCR and optional local-AI extraction, then tracks warranties and the real cost of owning things.<br><br>
-      <code>Java 25</code> <code>Spring Boot</code> <code>Vue 3</code> <code>PostgreSQL</code> <code>Ollama</code><br>
-      <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">Deploy</a> · <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault">Repo</a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DamTchorzewski/net-worth-planner"><img src="img/work/wealthlab.webp" alt="WealthLab: Financial planning" width="100%"></a><br>
+      <strong>WealthLab</strong> · <sub>Financial planning</sub><br>
+      <sub>Net-worth paths and Monte Carlo stress tests in the browser.</sub><br>
+      <sub><code>Angular</code> <code>TypeScript</code> <code>ECharts</code></sub><br>
+      <sub><a href="https://wealthlab.damreboot.pl">Live</a> · <a href="https://github.com/DamTchorzewski/net-worth-planner">Repo</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DamTchorzewski/game-save-backup"><img src="img/work/savevault.webp" alt="SaveVault: Cross-platform desktop app" width="100%"></a>
-      <br><br>
-      <strong>SaveVault</strong> — <em>Cross-platform desktop app</em><br>
-      Keeps every version of your game saves in a deduplicated chunk store and stops a corrupted save before it overwrites a good one.<br><br>
-      <code>C#</code> <code>.NET 10</code> <code>Avalonia</code> <code>Zstandard</code><br>
-      <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">Download</a> · <a href="https://github.com/DamTchorzewski/game-save-backup">Repo</a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DamTchorzewski/game-save-backup"><img src="img/work/savevault.webp" alt="SaveVault: Desktop app" width="100%"></a><br>
+      <strong>SaveVault</strong> · <sub>Desktop app</sub><br>
+      <sub>Versioned, deduplicated game saves with a corruption guard.</sub><br>
+      <sub><code>C#</code> <code>.NET 10</code> <code>Avalonia</code></sub><br>
+      <sub><a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">Download</a> · <a href="https://github.com/DamTchorzewski/game-save-backup">Repo</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DamTchorzewski/markdown-notes"><img src="img/work/notewright.webp" alt="Notewright: Desktop app" width="100%"></a><br>
+      <strong>Notewright</strong> · <sub>Desktop app</sub><br>
+      <sub>Markdown notes on your disk with links, Kanban and encryption.</sub><br>
+      <sub><code>Tauri 2</code> <code>Rust</code> <code>React</code></sub><br>
+      <sub><a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes">Repo</a></sub>
     </td>
   </tr>
 </table>
