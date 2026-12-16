@@ -369,6 +369,7 @@ const st = streaks(days);
 const stats = {
   repos: repos.length,
   stars: repos.reduce((sum, r) => sum + r.stargazers_count, 0),
+  forks: repos.reduce((sum, r) => sum + (r.forks_count ?? 0), 0),
   contributions: days.reduce((sum, [, n]) => sum + n, 0),
   ...st,
   months: lastMonths(days),
@@ -389,6 +390,8 @@ const pills = {
   stars: { icon: "star", color: "#e3b341", value: fmtShort(stats.stars), label: "stars" },
   contributions: { icon: "commit", color: "#3fb950", value: fmtShort(stats.contributions), label: "contributions" },
   repos: { icon: "repo", color: "#a371f7", value: fmtShort(stats.repos), label: "repositories" },
+  forks: { icon: "fork", color: "#58a6ff", value: fmtShort(stats.forks), label: "forks" },
+  streak: { icon: "flame", color: "#f0883e", value: `${st.longest} days`, label: "longest streak" },
 };
 for (const [id, p] of Object.entries(pills))
   for (const [name, c] of Object.entries(PILL_THEMES)) writeFileSync(join(OUT, `${id}-pill-${name}.svg`), pill(c, p));

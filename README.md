@@ -18,7 +18,11 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-pill-dark.svg"><img src="img/badges/views-pill-light.svg" alt="Profile views" height="28"></picture>
-  <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
+  <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a>
+  <a href="https://github.com/DamTchorzewski?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/forks-pill-dark.svg"><img src="img/stats/forks-pill-light.svg" alt="Forks" height="28"></picture></a>
+  <a href="https://github.com/DamTchorzewski?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/repos-pill-dark.svg"><img src="img/stats/repos-pill-light.svg" alt="Repositories" height="28"></picture></a>
+  <a href="https://github.com/DamTchorzewski"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/contributions-pill-dark.svg"><img src="img/stats/contributions-pill-light.svg" alt="Contributions in the last 12 months" height="28"></picture></a>
+  <a href="https://github.com/DamTchorzewski"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/streak-pill-dark.svg"><img src="img/stats/streak-pill-light.svg" alt="Longest contribution streak" height="28"></picture></a><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
 </p>
 
 ---
@@ -149,10 +153,6 @@ const stack = {
 ```
 
 </details>
-
-<p>
-<picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/stats/overview-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/stats/overview-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/stats/overview-dark.svg"><source media="(prefers-color-scheme: light)" srcset="img/stats/overview-light.svg"><img src="img/stats/overview-dark.svg" alt="GitHub activity: contributions, repositories, stars, streaks and the last 12 months" width="49.5%"></picture><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/stats/languages-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/stats/languages-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/stats/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="img/stats/languages-light.svg"><img src="img/stats/languages-dark.svg" alt="Most used languages by code size" width="49.5%"></picture>
-</p>
 
 <br>
 

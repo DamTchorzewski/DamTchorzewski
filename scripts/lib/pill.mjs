@@ -12,6 +12,8 @@ export const PILL_ICONS = {
   eye: `<path d="M1.5 12S5.5 4.5 12 4.5 22.5 12 22.5 12 18.5 19.5 12 19.5 1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3.2"/>`,
   star: `<path d="M12 2.8l2.8 5.8 6.4.8-4.7 4.4 1.2 6.3L12 17l-5.7 3.1 1.2-6.3-4.7-4.4 6.4-.8z"/>`,
   commit: `<circle cx="12" cy="12" r="3.6"/><path d="M2 12h6.4M15.6 12H22"/>`,
+  fork: `<circle cx="6" cy="5" r="2.4"/><circle cx="18" cy="5" r="2.4"/><circle cx="12" cy="19" r="2.4"/><path d="M6 7.4v1.6a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7.4M12 12v4.6"/>`,
+  flame: `<path d="M12 2.5c.5 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-2.2 1.2-3.6 2.2-4.6.3 1.6 1 2.6 2 3 0-3.2-.6-5.8.3-8.4z"/>`,
   repo: `<path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5zM5 20.5A2.5 2.5 0 0 0 7.5 23H19v-5"/>`,
 };
 // glyph widths in em for the 12.5px semibold digits and the 12px label (Segoe UI / SF are close enough)
