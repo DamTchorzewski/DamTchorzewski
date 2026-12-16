@@ -323,6 +323,50 @@ ${items}`;
 
 // ---------- main ----------
 // In Actions without the owner token the cards would drop private work - keep the committed ones instead.
+// Wide languages strip for the Full Tech Stack section: one segmented bar and a legend of the top eight in four columns.
+function languagesWide(c, s, { WW = 880, cols = 4 } = {}) {
+  const P = 24;
+  const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif";
+  const total = s.languages.reduce((sum, l) => sum + l.bytes, 0) || 1;
+  const top = s.languages.slice(0, 8).map((l) => ({ ...l, pct: (l.bytes / total) * 100 }));
+  const rest = 100 - top.reduce((sum, l) => sum + l.pct, 0);
+  const segments = rest >= 0.5 ? [...top, { name: "Other", pct: rest, other: true }] : top;
+  const color = (l) => (l.other ? c.muted : LANGUAGE_COLORS[l.name] ?? c.blue);
+  const barW = WW - 2 * P;
+  let x = P;
+  const bar = segments
+    .map((l, i) => {
+      const w = (l.pct / 100) * barW;
+      const r = `<rect x="${x.toFixed(2)}" y="50" width="${Math.max(0, w - (i < segments.length - 1 ? 2 : 0)).toFixed(2)}" height="8" fill="${color(l)}"/>`;
+      x += w;
+      return r;
+    })
+    .join("");
+  const colW = (WW - 2 * P) / cols;
+  const legend = top
+    .map((l, i) => {
+      const cx = P + (i % cols) * colW;
+      const y = 92 + Math.floor(i / cols) * 30;
+      const pct = l.pct >= 10 ? l.pct.toFixed(0) : l.pct.toFixed(1);
+      return `<circle cx="${cx + 5}" cy="${y - 4.5}" r="5" fill="${color(l)}"/>
+<text x="${cx + 17}" y="${y}" style="font:600 13.5px ${SANS};fill:${c.text}">${esc(l.name)}</text>
+<text x="${cx + colW - 22}" y="${y}" text-anchor="end" style="font:400 13px ${SANS};fill:${c.muted}">${pct}%</text>`;
+    })
+    .join("\n");
+  const H = 92 + Math.ceil(top.length / cols) * 30 - 6;
+  const label = `Most used languages by code size: ${top.map((l) => `${l.name} ${l.pct.toFixed(1)}%`).join(", ")}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${WW}" height="${H}" viewBox="0 0 ${WW} ${H}" role="img" aria-label="${label}">
+<title>${label}</title>
+<rect x=".5" y=".5" width="${WW - 1}" height="${H - 1}" rx="10" fill="${c.bg}" stroke="${c.border}"/>
+<text x="${P}" y="32" style="font:600 14px ${SANS};fill:${c.text}">Most used languages</text>
+<text x="${WW - P}" y="32" text-anchor="end" style="font:400 12.5px ${SANS};fill:${c.muted}">${cols > 2 ? `by code size · ${s.counted} repositories` : "by code size"}</text>
+<clipPath id="bar"><rect x="${P}" y="50" width="${barW}" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)"><rect x="${P}" y="50" width="${barW}" height="8" fill="${c.track}"/>${bar}</g>
+${legend}
+</svg>
+`;
+}
+
 // "Stars earned" badge next to the experience and views badges of README.md (same look as img/badges/views-*.svg)
 const BADGE_THEMES = {
   dark: { left: "#0d1117", border: "#30363d", label: "#6ea8ff", value: "#06121f", right: "#3fb6d6" },
@@ -382,6 +426,8 @@ mkdirSync(OUT, { recursive: true });
 for (const [name, c] of Object.entries(THEMES)) {
   writeFileSync(join(OUT, `overview-${name}.svg`), overviewCard(c, stats));
   writeFileSync(join(OUT, `languages-${name}.svg`), languagesCard(c, stats));
+  writeFileSync(join(OUT, `languages-wide-${name}.svg`), languagesWide(c, stats));
+  writeFileSync(join(OUT, `languages-wide-mobile-${name}.svg`), languagesWide(c, stats, { WW: 440, cols: 2 }));
 }
 for (const [name, c] of Object.entries(BADGE_THEMES)) writeFileSync(join(OUT, `stars-${name}.svg`), starsBadge(c, stats.stars));
 // counter pills next to About Me

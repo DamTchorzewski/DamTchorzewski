@@ -132,6 +132,8 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <br>
 
+<p align="center"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/stats/languages-wide-mobile-dark.svg"><source media="(max-width: 600px)" srcset="img/stats/languages-wide-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="img/stats/languages-wide-dark.svg"><img src="img/stats/languages-wide-light.svg" alt="Most used languages by code size" width="100%"></picture></p>
+
 ```ts
 const stack = {
   languages: ["TypeScript", "JavaScript", "Python", "C#", "Java", "Rust", "SQL", "PHP", "HTML5", "CSS3", "Sass"],
