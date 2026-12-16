@@ -13,6 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { PILL_THEMES, pill } from "./lib/pill.mjs";
 
 const USER = "DamTchorzewski";
 const OUT = join(dirname(fileURLToPath(import.meta.url)), "../img/badges");
@@ -70,4 +71,6 @@ try {
 }
 mkdirSync(OUT, { recursive: true });
 for (const [name, c] of Object.entries(THEMES)) writeFileSync(join(OUT, `views-${name}.svg`), badge(c, count));
+for (const [name, c] of Object.entries(PILL_THEMES))
+  writeFileSync(join(OUT, `views-pill-${name}.svg`), pill(c, { icon: "eye", color: "#3fb6d6", value: count.toLocaleString("en-US"), label: "profile views" }));
 console.log(`views: ${count} -> views-dark.svg + views-light.svg`);

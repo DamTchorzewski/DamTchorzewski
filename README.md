@@ -17,8 +17,10 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 - **Open to** — Full-Stack / Frontend roles (B2B / contract) in product teams and custom engineering projects. [Get in touch →](mailto:damianchabracki@gmail.com)
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-dark.svg"><img src="img/badges/views-light.svg" alt="Profile views" height="24"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-dark.svg"><img src="img/stats/stars-light.svg" alt="Stars earned" height="24"></picture><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-pill-dark.svg"><img src="img/badges/views-pill-light.svg" alt="Profile views" height="28"></picture>
+  <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a>
+  <a href="https://github.com/DamTchorzewski"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/contributions-pill-dark.svg"><img src="img/stats/contributions-pill-light.svg" alt="Contributions in the last 12 months" height="28"></picture></a>
+  <a href="https://github.com/DamTchorzewski?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/repos-pill-dark.svg"><img src="img/stats/repos-pill-light.svg" alt="Repositories" height="28"></picture></a><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
 </p>
 
 ---

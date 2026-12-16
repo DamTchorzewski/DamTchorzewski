@@ -12,6 +12,7 @@
  * Zero dependencies, Node 20+.
  */
 import { mkdirSync, writeFileSync } from "node:fs";
+import { PILL_THEMES, pill } from "./lib/pill.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -382,6 +383,15 @@ for (const [name, c] of Object.entries(THEMES)) {
   writeFileSync(join(OUT, `languages-${name}.svg`), languagesCard(c, stats));
 }
 for (const [name, c] of Object.entries(BADGE_THEMES)) writeFileSync(join(OUT, `stars-${name}.svg`), starsBadge(c, stats.stars));
+// counter pills next to About Me
+const fmtShort = (n) => (n >= 10000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, "")}k` : n.toLocaleString("en-US"));
+const pills = {
+  stars: { icon: "star", color: "#e3b341", value: fmtShort(stats.stars), label: "stars" },
+  contributions: { icon: "commit", color: "#3fb950", value: fmtShort(stats.contributions), label: "contributions" },
+  repos: { icon: "repo", color: "#a371f7", value: fmtShort(stats.repos), label: "repositories" },
+};
+for (const [id, p] of Object.entries(pills))
+  for (const [name, c] of Object.entries(PILL_THEMES)) writeFileSync(join(OUT, `${id}-pill-${name}.svg`), pill(c, p));
 console.log(
   `repos ${stats.repos}, stars ${stats.stars}, contributions ${stats.contributions}, streak ${st.current}/${st.longest}, best ${st.best}, languages ${stats.languages.length} (${counted} repos)`,
 );

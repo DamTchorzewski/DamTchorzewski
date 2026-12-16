@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add img/badges/views-dark.svg img/badges/views-light.svg
+          git add img/badges/views-dark.svg img/badges/views-light.svg img/badges/views-pill-dark.svg img/badges/views-pill-light.svg
           if git diff --staged --quiet; then
             echo "Views unchanged"
           else
