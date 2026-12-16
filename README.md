@@ -40,7 +40,10 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 ---
 
-### Engineering Focus
+<details>
+<summary><strong>Engineering Focus</strong> — click to expand</summary>
+
+<br>
 
 | Domain | Production Scope |
 | :--- | :--- |
@@ -50,7 +53,7 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 | **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), local LLMs with `Spring AI` / `Ollama`, in-browser video with `WebCodecs` / `WebGL2`, GIS maps, SCADA/HMI telemetry |
 | **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
 
----
+</details>
 
 <details>
 <summary><strong>Open Source & Public Projects (22)</strong> — click to expand</summary>
