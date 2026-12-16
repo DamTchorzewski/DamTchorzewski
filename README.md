@@ -19,6 +19,8 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
   <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
 </p>
 
+---
+
 ### Selected Work
 
 <p>
@@ -34,6 +36,8 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <p align="center"><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</p>
 
+---
+
 ### Engineering Focus
 
 | Domain | Production Scope |
@@ -44,8 +48,12 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 | **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), local LLMs with `Spring AI` / `Ollama`, in-browser video with `WebCodecs` / `WebGL2`, GIS maps, SCADA/HMI telemetry |
 | **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
 
+---
+
 <details>
-<summary><h3>Open Source & Public Projects (22)</h3></summary>
+<summary><strong>Open Source & Public Projects (22)</strong> — click to expand</summary>
+
+<br>
 
 <p>
   <a href="https://github.com/DamTchorzewski/net-worth-planner"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-wealthlab-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-wealthlab-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-wealthlab-dark.svg"><img src="img/cards/mini-wealthlab-light.svg" alt="WealthLab (Net-worth planner). Stack: Angular." width="32.6%"></picture></a>
@@ -89,7 +97,9 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 </details>
 
 <details>
-<summary><h3>Commercial & Private Systems (8)</h3></summary>
+<summary><strong>Commercial & Private Systems (8)</strong> — click to expand</summary>
+
+<br>
 
 <p>
   <a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-damreboot-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-damreboot-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-damreboot-dark.svg"><img src="img/cards/mini-damreboot-light.svg" alt="DamReboot (Company platform). Stack: Next.js, MongoDB." width="32.6%"></picture></a>
@@ -109,7 +119,9 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 </details>
 
 <details>
-<summary><h3>Full Tech Stack</h3></summary>
+<summary><strong>Full Tech Stack</strong> — click to expand</summary>
+
+<br>
 
 ```ts
 const stack = {
