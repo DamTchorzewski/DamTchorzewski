@@ -4,17 +4,15 @@
   <img src="img/banner/damreboot-dark.svg" alt="DamReboot: Full-Stack Developer. Frontend, architecture, backend, DevOps." width="100%">
 </picture>
 
-<p align="center"><a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/company-dark.svg"><img src="img/badges/company-light.svg" alt="damreboot.pl: company website" height="36"></picture></a><a href="https://cv.damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/cv-dark.svg"><img src="img/badges/cv-light.svg" alt="CV portal: portfolio and CV" height="36"></picture></a><a href="https://www.linkedin.com/in/damian-tchorzewski-3b2388275/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/linkedin-dark.svg"><img src="img/badges/linkedin-light.svg" alt="LinkedIn: let's connect" height="36"></picture></a><a href="mailto:damianchabracki@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/email-dark.svg"><img src="img/badges/email-light.svg" alt="E-mail: write to me" height="36"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/status-dark.svg"><img src="img/badges/status-light.svg" alt="Status: open for B2B / projects" height="36"></picture></p>
-
----
-
 ### Hi, I'm Damian 👋
 
 Full-Stack Software Engineer building production web, desktop, and mobile applications — primarily in **TypeScript** (`React`, `Next.js`, `Node.js`, `NestJS`), **Python**, and **C#**.
 
 - **Founder @ [DamReboot IT](https://damreboot.pl)** — custom software, multi-tenant B2B platforms, and end-to-end product delivery.
 - **Core focus** — scalable system architecture, type-safe APIs, real-time interfaces, and `Docker` / `CI/CD` production workflows.
-- **Open to** — Full-Stack / Frontend roles (B2B / contract) in product teams and custom engineering projects. [Get in touch →](mailto:damianchabracki@gmail.com)
+- **Open to** — Full-Stack / Frontend roles (B2B / contract) in product teams and custom engineering projects.
+
+**[Portfolio & CV](https://cv.damreboot.pl)** · **[LinkedIn](https://www.linkedin.com/in/damian-tchorzewski-3b2388275/)** · **[E-mail](mailto:damianchabracki@gmail.com)**
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-pill-dark.svg"><img src="img/badges/views-pill-light.svg" alt="Profile views" height="28"></picture>
