@@ -10,7 +10,7 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 - **Founder of [DamReboot IT](https://damreboot.pl)** — custom software, multi-tenant B2B platforms, and end-to-end product delivery.
 - **Core focus** — scalable system architecture, type-safe APIs, real-time interfaces, and `Docker` / `CI/CD` production workflows.
-- **Recent: Proffico** (2025–2026, B2B) — Frontend / Full-Stack Developer on critical-infrastructure software for water treatment plants under NIS2: `SCADA/HMI` telemetry (`React`, `Electron`), field-technician mobile apps and GIS tools.
+- **Recent: Proffico** (2025–2026) — NIS2 critical-infrastructure software: `SCADA/HMI` telemetry, field-technician apps, and GIS tools.
 - **Open to** — Full-Stack / Frontend roles (B2B / contract) in product teams and custom engineering projects. [Portfolio & CV →](https://cv.damreboot.pl)
 
 **[LinkedIn](https://www.linkedin.com/in/damian-tchorzewski-3b2388275/)** · **[E-mail](mailto:damianchabracki@gmail.com)**
