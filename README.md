@@ -6,8 +6,6 @@
 
 <p align="center"><a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/company-dark.svg"><img src="img/badges/company-light.svg" alt="damreboot.pl: company website" height="36"></picture></a><a href="https://cv.damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/cv-dark.svg"><img src="img/badges/cv-light.svg" alt="CV portal: portfolio and CV" height="36"></picture></a><a href="https://www.linkedin.com/in/damian-tchorzewski-3b2388275/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/linkedin-dark.svg"><img src="img/badges/linkedin-light.svg" alt="LinkedIn: let's connect" height="36"></picture></a><a href="mailto:damianchabracki@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/email-dark.svg"><img src="img/badges/email-light.svg" alt="E-mail: write to me" height="36"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/status-dark.svg"><img src="img/badges/status-light.svg" alt="Status: open for B2B / projects" height="36"></picture></p>
 
----
-
 ### Hi, I'm Damian 👋
 
 Full-Stack Software Engineer building production web, desktop, and mobile applications — primarily in **TypeScript** (`React`, `Next.js`, `Node.js`, `NestJS`), **Python**, and **C#**.
@@ -18,14 +16,10 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-pill-dark.svg"><img src="img/badges/views-pill-light.svg" alt="Profile views" height="28"></picture>
-  <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a>
-  <a href="https://github.com/DamTchorzewski"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/contributions-pill-dark.svg"><img src="img/stats/contributions-pill-light.svg" alt="Contributions in the last 12 months" height="28"></picture></a>
-  <a href="https://github.com/DamTchorzewski?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/repos-pill-dark.svg"><img src="img/stats/repos-pill-light.svg" alt="Repositories" height="28"></picture></a><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
+  <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
 </p>
 
----
-
-## Selected Work
+### Selected Work
 
 <p>
   <a href="https://github.com/DamTchorzewski/browser-screen-recorder"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-framecraft-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-framecraft-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-framecraft-dark.svg"><img src="img/cards/work-framecraft-light.svg" alt="FrameCraft (Browser video studio): Screen recordings with auto-zoom and blur, encoded locally. Stack: Vue 3, TypeScript, WebCodecs. Opens the repository." width="32.6%"></picture></a>
@@ -38,11 +32,9 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
   <a href="https://github.com/DamTchorzewski/markdown-notes"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-notewright-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-notewright-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-notewright-dark.svg"><img src="img/cards/work-notewright-light.svg" alt="Notewright (Desktop app): Markdown notes on your disk with wiki links and encryption. Stack: Tauri 2, Rust, React. Opens the repository." width="32.6%"></picture></a>
 </p>
 
-<p align="center"><sub><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</sub></p>
+<p align="center"><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</p>
 
----
-
-## Engineering Focus
+### Engineering Focus
 
 | Domain | Production Scope |
 | :--- | :--- |
@@ -52,12 +44,8 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 | **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), local LLMs with `Spring AI` / `Ollama`, in-browser video with `WebCodecs` / `WebGL2`, GIS maps, SCADA/HMI telemetry |
 | **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
 
----
-
 <details>
-<summary><strong>More Public Projects & Open Source (22)</strong> — click to expand</summary>
-
-<br>
+<summary><h3>Open Source & Public Projects (22)</h3></summary>
 
 <p>
   <a href="https://github.com/DamTchorzewski/net-worth-planner"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-wealthlab-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-wealthlab-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-wealthlab-dark.svg"><img src="img/cards/mini-wealthlab-light.svg" alt="WealthLab (Net-worth planner). Stack: Angular." width="32.6%"></picture></a>
@@ -101,9 +89,7 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 </details>
 
 <details>
-<summary><strong>Commercial & Private Systems (8)</strong> — click to expand</summary>
-
-<br>
+<summary><h3>Commercial & Private Systems (8)</h3></summary>
 
 <p>
   <a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-damreboot-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-damreboot-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-damreboot-dark.svg"><img src="img/cards/mini-damreboot-light.svg" alt="DamReboot (Company platform). Stack: Next.js, MongoDB." width="32.6%"></picture></a>
@@ -123,9 +109,7 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 </details>
 
 <details>
-<summary><strong>Full Tech Stack</strong> — click to expand</summary>
-
-<br>
+<summary><h3>Full Tech Stack</h3></summary>
 
 ```ts
 const stack = {
