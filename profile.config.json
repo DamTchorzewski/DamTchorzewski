@@ -597,11 +597,11 @@
     {
       "id": "framecraft",
       "title": "FrameCraft",
-      "tag": "Browser video studio",
+      "tag": "Video studio",
       "repo": "browser-screen-recorder",
       "visibility": "public",
       "color": ["#fb7185", "#be123c"],
-      "text": "Screen recordings with **auto-zoom** and blur, encoded locally.",
+      "text": "Screen recordings with auto-zoom, encoded locally.",
       "tech": ["Vue 3", "TypeScript", "WebCodecs"]
     },
     {
@@ -611,47 +611,47 @@
       "repo": "user-management-dashboard",
       "visibility": "public",
       "color": ["#60a5fa", "#1d4ed8"],
-      "text": "Self-hosted users, roles, **passkeys** and an audit log.",
+      "text": "Self-hosted users, roles, passkeys, audit log.",
       "tech": ["NestJS", "React", "PostgreSQL"]
     },
     {
       "id": "ownledger",
       "title": "OwnLedger",
-      "tag": "Local AI",
+      "tag": "Receipt vault",
       "repo": "self-hosted-receipt-vault",
       "visibility": "public",
       "color": ["#e0a96d", "#8a5a1c"],
-      "text": "Receipts become searchable records with **OCR** and local AI.",
+      "text": "Receipts to searchable records with OCR and AI.",
       "tech": ["Spring Boot", "Vue 3", "PostgreSQL"]
     },
     {
       "id": "wealthlab",
       "title": "WealthLab",
-      "tag": "Planning",
+      "tag": "Net-worth planner",
       "repo": "net-worth-planner",
       "visibility": "public",
       "color": ["#a78bfa", "#6d28d9"],
-      "text": "Net-worth paths and **Monte Carlo** stress tests in the browser.",
+      "text": "Net-worth paths and Monte Carlo stress tests.",
       "tech": ["Angular", "TypeScript", "ECharts"]
     },
     {
       "id": "savevault",
       "title": "SaveVault",
-      "tag": "Desktop app",
+      "tag": "Save backup",
       "repo": "game-save-backup",
       "visibility": "public",
       "color": ["#bef264", "#4d7c0f"],
-      "text": "Versioned, **deduplicated** game saves with a corruption guard.",
+      "text": "Versioned, deduplicated saves with a corruption guard.",
       "tech": ["C#", ".NET 10", "Avalonia"]
     },
     {
       "id": "notewright",
       "title": "Notewright",
-      "tag": "Desktop app",
+      "tag": "Markdown notes",
       "repo": "markdown-notes",
       "visibility": "public",
       "color": ["#f0876e", "#b4432b"],
-      "text": "Markdown notes on your disk with **wiki links** and encryption.",
+      "text": "Markdown notes on disk with links and encryption.",
       "tech": ["Tauri 2", "Rust", "React"]
     }
   ],
