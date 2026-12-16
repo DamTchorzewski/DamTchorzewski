@@ -52,30 +52,44 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <br>
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **WealthLab** | Net-worth planner with Monte Carlo stress tests, fully in-browser | `Angular`, `TypeScript` | [Repo](https://github.com/DamTchorzewski/net-worth-planner) · [Live](https://wealthlab.damreboot.pl) |
-| **Circlewise** | Local-first personal CRM with keep-in-touch reminders | `React`, `TypeScript`, `Dexie` | [Repo](https://github.com/DamTchorzewski/contact-manager) · [Live](https://contact-manager.damreboot.pl) |
-| **Footmark** | E-mail signatures ready for Gmail and Outlook, team CSV | `React`, `TypeScript`, `PWA` | [Repo](https://github.com/DamTchorzewski/email-footer-generator) · [Live](https://email-footer-generator.damreboot.pl) |
-| **Calqo** | Scientific, programmer and graphing calculator with exact decimals | `Svelte 5`, `TypeScript` | [Repo](https://github.com/DamTchorzewski/scientific-calculator) · [Live](https://scientific-calculator.damreboot.pl) |
-| **Notewright** | Markdown notes on your disk: wiki links, Kanban, encrypted vault | `Tauri 2`, `Rust`, `React` | [Repo](https://github.com/DamTchorzewski/markdown-notes) · [Download](https://github.com/DamTchorzewski/markdown-notes/releases/latest) |
-| **Piggo** | Finance PWA: multi-currency accounts, budgets, savings goals | `React 19`, `TypeScript`, `Firebase` | [Repo](https://github.com/DamTchorzewski/finance-tracker) · [Live](https://piggo-finance.web.app) |
-| **Piggo API** | Typed REST API of the finance tracker on Cloud Run | `TypeScript`, `Hono`, `Zod` | [Repo](https://github.com/DamTchorzewski/finance-tracker-api) |
-| **Kadr** | Movie discovery on TMDB: trends, filters, watchlist | `React`, `TypeScript`, `Tailwind CSS` | [Repo](https://github.com/DamTchorzewski/movie-discovery) · [Live](https://damtchorzewski.github.io/movie-discovery/) |
-| **Character Wiki** | Rick and Morty fan wiki with instant search | `Astro`, `React`, `TypeScript` | [Repo](https://github.com/DamTchorzewski/character-wiki-explorer) · [Live](https://damtchorzewski.github.io/character-wiki-explorer/) |
-| **Wallet** | Income and expense tracker with charts and a demo | `React`, `Redux Toolkit`, `Firebase` | [Repo](https://github.com/DamTchorzewski/personal-finance-manager) · [Live](https://damtchorzewski.github.io/personal-finance-manager/) |
-| **Wallet API** | REST API with Firebase Auth and Swagger docs | `Node.js`, `Express`, `Firestore` | [Repo](https://github.com/DamTchorzewski/personal-finance-manager-api) |
-| **IEEE 754 Simulator** | Step-by-step decimal to 64-bit float conversion | `C#`, `.NET`, `xUnit` | [Repo](https://github.com/DamTchorzewski/ieee754-conversion-simulator) |
-| **Cafe Control** | Console cafe system: orders, payments, sales statistics | `Java`, `OOP` | [Repo](https://github.com/DamTchorzewski/cafe-management-system) |
-| **ID Verification** | ID-document check: OCR, country match, face detection | `Python`, `OpenCV`, `Tesseract` | [Repo](https://github.com/DamTchorzewski/id-verification) |
-| **Next-Word Prediction** | Bidirectional LSTM that suggests the next word | `Python`, `PyTorch`, `NLTK` | [Repo](https://github.com/DamTchorzewski/next-word-prediction) · [Live](https://damtchorzewski.github.io/next-word-prediction/) |
-| **Nord Studio** | Scroll-driven creative agency site with case studies | `Astro`, `Tailwind CSS`, `GSAP` | [Repo](https://github.com/DamTchorzewski/creative-agency-website) · [Live](https://damtchorzewski.github.io/creative-agency-website/) |
-| **Velluto** | Scroll-driven gelato brand site, WCAG 2.2 AA | `Astro`, `Tailwind CSS`, `GSAP` | [Repo](https://github.com/DamTchorzewski/gelato-brand-website) · [Live](https://damtchorzewski.github.io/gelato-brand-website/) |
-| **Portfolio Template** | Developer portfolio from one typed content file | `Astro`, `TypeScript` | [Repo](https://github.com/DamTchorzewski/portfolio-website-template) · [Live](https://damtchorzewski.github.io/portfolio-website-template/) |
-| **TMDb Browser** | Movie search, trailers and watchlists in vanilla JS | `JavaScript`, `Parcel`, `SASS` | [Repo](https://github.com/DamTchorzewski/tmdb-movie-browser) · [Live](https://damtchorzewski.github.io/tmdb-movie-browser/) |
-| **Food Brand Landing** | Mobile-first landing page with a reviews slider | `HTML5`, `SASS`, `BEM` | [Repo](https://github.com/DamTchorzewski/food-brand-landing-page) · [Live](https://damtchorzewski.github.io/food-brand-landing-page/) |
-| **Web Studio** | Two-page agency site with a portfolio grid | `HTML5`, `SASS`, `JavaScript` | [Repo](https://github.com/DamTchorzewski/digital-agency-website) · [Live](https://damtchorzewski.github.io/digital-agency-website/) |
-| **Hotel Booking (team)** | Team project: hotel and holiday-package booking site | `TypeScript` | [Repo](https://github.com/DamTchorzewski/projekt-c-hotel) · [Live](https://damtchorzewski.github.io/projekt-c-hotel/) |
+<p>
+  <a href="https://github.com/DamTchorzewski/net-worth-planner"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-wealthlab-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-wealthlab-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-wealthlab-dark.svg"><img src="img/cards/mini-wealthlab-light.svg" alt="WealthLab (Net-worth planner): Net-worth planner with Monte Carlo stress tests. Angular" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/contact-manager"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-circlewise-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-circlewise-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-circlewise-dark.svg"><img src="img/cards/mini-circlewise-light.svg" alt="Circlewise (Personal CRM): Local-first personal CRM with reminders. React Dexie" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/email-footer-generator"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-footmark-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-footmark-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-footmark-dark.svg"><img src="img/cards/mini-footmark-light.svg" alt="Footmark (E-mail signatures): E-mail signatures for Gmail and Outlook. React PWA" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/scientific-calculator"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-calqo-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-calqo-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-calqo-dark.svg"><img src="img/cards/mini-calqo-light.svg" alt="Calqo (Calculator): Calculator with exact decimals and graphs. Svelte 5" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/markdown-notes"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-notewright-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-notewright-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-notewright-dark.svg"><img src="img/cards/mini-notewright-light.svg" alt="Notewright (Desktop app): Markdown notes with wiki links and Kanban. Tauri Rust" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/finance-tracker"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-finance-tracker-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-finance-tracker-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-finance-tracker-dark.svg"><img src="img/cards/mini-finance-tracker-light.svg" alt="finance-tracker (Finance tracker): Finance PWA: accounts, budgets, goals. React 19 Firebase" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/finance-tracker-api"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-finance-tracker-api-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-finance-tracker-api-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-finance-tracker-api-dark.svg"><img src="img/cards/mini-finance-tracker-api-light.svg" alt="finance-tracker-api (REST API): Typed REST API on Cloud Run. Hono Zod" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/movie-discovery"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-movie-discovery-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-movie-discovery-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-movie-discovery-dark.svg"><img src="img/cards/mini-movie-discovery-light.svg" alt="movie-discovery (Movie discovery): Movie discovery on TMDB with a watchlist. React" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/character-wiki-explorer"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-character-wiki-explorer-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-character-wiki-explorer-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-character-wiki-explorer-dark.svg"><img src="img/cards/mini-character-wiki-explorer-light.svg" alt="character-wiki-explorer (Fan wiki): Rick and Morty fan wiki, instant search. Astro" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/personal-finance-manager"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-wallet-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-wallet-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-wallet-dark.svg"><img src="img/cards/mini-wallet-light.svg" alt="personal-finance-manager (Personal finance): Income and expense tracker with charts. Redux Toolkit" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/personal-finance-manager-api"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-pfm-api-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-pfm-api-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-pfm-api-dark.svg"><img src="img/cards/mini-pfm-api-light.svg" alt="personal-finance-manager-api (REST API): REST API with Firebase Auth and Swagger. Express" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/ieee754-conversion-simulator"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-float64converter-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-float64converter-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-float64converter-dark.svg"><img src="img/cards/mini-float64converter-light.svg" alt="ieee754-conversion-simulator (IEEE 754): Step-by-step IEEE 754 conversion. C# xUnit" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/cafe-management-system"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-cafecontrol-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-cafecontrol-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-cafecontrol-dark.svg"><img src="img/cards/mini-cafecontrol-light.svg" alt="cafe-management-system (Café system): Console cafe system with sales stats. Java" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/id-verification"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-id-verification-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-id-verification-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-id-verification-dark.svg"><img src="img/cards/mini-id-verification-light.svg" alt="id-verification (OpenCV + OCR): ID check: OCR, country match, faces. Python OpenCV" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/next-word-prediction"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-next-word-prediction-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-next-word-prediction-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-next-word-prediction-dark.svg"><img src="img/cards/mini-next-word-prediction-light.svg" alt="next-word-prediction (Language model): LSTM that suggests the next word. PyTorch" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/creative-agency-website"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-creative-agency-website-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-creative-agency-website-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-creative-agency-website-dark.svg"><img src="img/cards/mini-creative-agency-website-light.svg" alt="creative-agency-website (Agency site): Scroll-driven agency site. Astro GSAP" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/gelato-brand-website"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-gelato-brand-website-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-gelato-brand-website-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-gelato-brand-website-dark.svg"><img src="img/cards/mini-gelato-brand-website-light.svg" alt="gelato-brand-website (Brand site): Scroll-driven gelato brand, WCAG 2.2 AA. Astro GSAP" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/portfolio-website-template"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-portfolio-website-template-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-portfolio-website-template-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-portfolio-website-template-dark.svg"><img src="img/cards/mini-portfolio-website-template-light.svg" alt="portfolio-website-template (Template): Portfolio from one typed content file. Astro" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/tmdb-movie-browser"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-tmdb-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-tmdb-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-tmdb-dark.svg"><img src="img/cards/mini-tmdb-light.svg" alt="tmdb-movie-browser (Movie browser): Movie search and trailers in vanilla JS. Parcel" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/food-brand-landing-page"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-icecream-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-icecream-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-icecream-dark.svg"><img src="img/cards/mini-icecream-light.svg" alt="food-brand-landing-page (Landing page): Mobile-first landing page. SASS BEM" width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/digital-agency-website"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-webstudio-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-webstudio-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-webstudio-dark.svg"><img src="img/cards/mini-webstudio-light.svg" alt="digital-agency-website (Agency site): Two-page agency site with a portfolio. SASS" width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/projekt-c-hotel"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-projekt-c-hotel-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-projekt-c-hotel-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-projekt-c-hotel-dark.svg"><img src="img/cards/mini-projekt-c-hotel-light.svg" alt="projekt-c-hotel (Team project): Team project: hotel booking site. TypeScript" width="32.6%"></picture></a>
+</p>
 
 </details>
 
@@ -84,16 +98,20 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <br>
 
-| System / Domain | Scope & Engineering Highlights | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **DamReboot IT Platform** | Offer site, multi-tenant client portal with CRM, invoicing and Kanban automation, and a CV portfolio in one monorepo, self-hosted | `TypeScript`, `Next.js`, `Turborepo`, `MongoDB`, `Docker` | [Live](https://damreboot.pl) |
-| **Critical Infrastructure (Proffico)** | SCADA/HMI-class telemetry, GIS maps and field apps for water infrastructure, built to NIS2 and WCAG standards | `TypeScript`, `React`, `React Native`, `ECharts`, `Mapbox GL` | — |
-| **Rikigo** | Oversized-cargo marketplace: price offers and carrier bids on a state machine with a double-entry ledger | `TypeScript`, `Next.js`, `Turborepo`, `PostgreSQL` | — |
-| **Czarymary Okulary** | Optical salon website with light/dark mode, Lighthouse 100 performance and SEO | `Next.js`, `TypeScript`, `Tailwind CSS` | [Live](https://czarymaryokulary.pl) |
-| **Pogotowie Glazurnicze** | Renovation firm lead-gen site with a quote form, Lighthouse 100/100/100 | `Next.js`, `TypeScript`, `Zod` | [Live](https://pogotowieglazurnicze.pl) |
-| **KarCar Service** | Premium-car workshop site, static export with build-time social news | `Next.js`, `TypeScript`, `Firebase` | — |
-| **Souler** | Fashion designer portfolio with lookbooks, i18n and no tracking | `Next.js`, `TypeScript`, `Playwright` | — |
-| **UI Components** | Private library of reusable React components with a live gallery | `React`, `TypeScript`, `Tailwind CSS`, `GSAP` | — |
+<p>
+  <a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-damreboot-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-damreboot-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-damreboot-dark.svg"><img src="img/cards/mini-damreboot-light.svg" alt="damreboot (Company platform): Offer site, client portal with CRM, CV portfolio. Next.js MongoDB" width="32.6%"></picture></a>
+  <picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-proffico-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-proffico-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-proffico-dark.svg"><img src="img/cards/mini-proffico-light.svg" alt="Proffico (Critical infra): SCADA/HMI telemetry and GIS apps to NIS2. React TypeScript" width="32.6%"></picture>
+  <picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-rikigo-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-rikigo-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-rikigo-dark.svg"><img src="img/cards/mini-rikigo-light.svg" alt="rikigo (Cargo marketplace): Cargo marketplace on a state machine and ledger. PostgreSQL" width="32.6%"></picture>
+</p>
+<p>
+  <a href="https://czarymaryokulary.pl"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-czarymary-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-czarymary-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-czarymary-dark.svg"><img src="img/cards/mini-czarymary-light.svg" alt="czarymaryokulary (Retail web): Optical salon site, Lighthouse 100. Next.js" width="32.6%"></picture></a>
+  <a href="https://pogotowieglazurnicze.pl/"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-glazurnicze-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-glazurnicze-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-glazurnicze-dark.svg"><img src="img/cards/mini-glazurnicze-light.svg" alt="pogotowieglazurnicze (Lead-gen web): Renovation lead-gen site, 100/100/100. Next.js Zod" width="32.6%"></picture></a>
+  <picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-karcar-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-karcar-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-karcar-dark.svg"><img src="img/cards/mini-karcar-light.svg" alt="karcar (Auto-service web): Premium-car workshop, static export. Next.js" width="32.6%"></picture>
+</p>
+<p>
+  <picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-souler-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-souler-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-souler-dark.svg"><img src="img/cards/mini-souler-light.svg" alt="souler (Portfolio web): Fashion portfolio, no tracking, i18n. Next.js" width="32.6%"></picture>
+  <picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-ui-components-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-ui-components-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-ui-components-dark.svg"><img src="img/cards/mini-ui-components-light.svg" alt="ui-components (Component library): Private library of React components. React GSAP" width="32.6%"></picture>
+</p>
 
 </details>
 
@@ -116,18 +134,13 @@ const stack = {
   testing:   ["Vitest", "Jest", "Playwright", "Testing Library", "axe-core", "xUnit", "JUnit 5", "Storybook"],
   devops:    ["Docker & Compose", "GitHub Actions (CI/CD)", "Turborepo", "pnpm", "Nginx Reverse Proxy", "Caddy",
               "Microsoft Azure", "Google Cloud Run", "Grafana", "Linux VPS", "Lighthouse"],
+  tools:     ["Git", "GitHub", "VS Code", "Claude", "Bash", "Terminal", "Figma", "npm", "Vite", "Parcel", "Webpack",
+              "Babel", "ESLint", "Browserslist", "Insomnia", "Web3Forms", "WordPress", "CodePen", "Slack", "Trello",
+              "Windows", "BIOS", "Office"],
 } as const;
 ```
 
 <br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/cards/tools-terminal-dark.svg"><img src="img/cards/tools-terminal-light.svg" alt="npm ls --all: 46 languages and tools: Git, GitHub, GitHub Actions, VS Code, Claude Code, Claude, Gemini, Bash, Figma, HTML5, CSS3, shadcn/ui, Sass, BEM, Zod, npm, pnpm, Turborepo, Terminal, Parcel, Webpack, CodePen, Slack, Trello, Browserslist, Windows, BIOS, Office, Vite, MongoDB, Prisma, Docker, Firebase, Web3Forms, Jest, Vitest, Playwright, Storybook, ESLint, Redux, Babel, Express, Insomnia, PHP, WordPress, MySQL" width="100%"></picture>
-
-</details>
-
----
-
-## GitHub Activity
 
 <p>
   <picture>
@@ -145,6 +158,8 @@ const stack = {
     <img src="img/stats/languages-dark.svg" alt="Most used languages by code size" width="49.7%">
   </picture>
 </p>
+
+</details>
 
 ---
 

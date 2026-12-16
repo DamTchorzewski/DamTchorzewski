@@ -654,5 +654,161 @@
       "text": "Markdown notes on your disk with **wiki links** and encryption.",
       "tech": ["Tauri 2", "Rust", "React"]
     }
+  ],
+  "mini": [
+    {
+      "id": "wealthlab",
+      "group": "public",
+      "blurb": "Net-worth planner with Monte Carlo stress tests. `Angular`"
+    },
+    {
+      "id": "circlewise",
+      "group": "public",
+      "blurb": "Local-first personal CRM with reminders. `React` `Dexie`"
+    },
+    {
+      "id": "footmark",
+      "group": "public",
+      "blurb": "E-mail signatures for Gmail and Outlook. `React` `PWA`"
+    },
+    {
+      "id": "calqo",
+      "group": "public",
+      "blurb": "Calculator with exact decimals and graphs. `Svelte 5`"
+    },
+    {
+      "id": "notewright",
+      "group": "public",
+      "blurb": "Markdown notes with wiki links and Kanban. `Tauri` `Rust`"
+    },
+    {
+      "id": "finance-tracker",
+      "group": "public",
+      "blurb": "Finance PWA: accounts, budgets, goals. `React 19` `Firebase`"
+    },
+    {
+      "id": "finance-tracker-api",
+      "group": "public",
+      "blurb": "Typed REST API on Cloud Run. `Hono` `Zod`"
+    },
+    {
+      "id": "movie-discovery",
+      "group": "public",
+      "blurb": "Movie discovery on TMDB with a watchlist. `React`"
+    },
+    {
+      "id": "character-wiki-explorer",
+      "group": "public",
+      "blurb": "Rick and Morty fan wiki, instant search. `Astro`"
+    },
+    {
+      "id": "wallet",
+      "group": "public",
+      "blurb": "Income and expense tracker with charts. `Redux Toolkit`"
+    },
+    {
+      "id": "pfm-api",
+      "group": "public",
+      "blurb": "REST API with Firebase Auth and Swagger. `Express`"
+    },
+    {
+      "id": "float64converter",
+      "group": "public",
+      "blurb": "Step-by-step IEEE 754 conversion. `C#` `xUnit`"
+    },
+    {
+      "id": "cafecontrol",
+      "group": "public",
+      "blurb": "Console cafe system with sales stats. `Java`"
+    },
+    {
+      "id": "id-verification",
+      "group": "public",
+      "blurb": "ID check: OCR, country match, faces. `Python` `OpenCV`"
+    },
+    {
+      "id": "next-word-prediction",
+      "group": "public",
+      "blurb": "LSTM that suggests the next word. `PyTorch`"
+    },
+    {
+      "id": "creative-agency-website",
+      "group": "public",
+      "blurb": "Scroll-driven agency site. `Astro` `GSAP`"
+    },
+    {
+      "id": "gelato-brand-website",
+      "group": "public",
+      "blurb": "Scroll-driven gelato brand, WCAG 2.2 AA. `Astro` `GSAP`"
+    },
+    {
+      "id": "portfolio-website-template",
+      "group": "public",
+      "blurb": "Portfolio from one typed content file. `Astro`"
+    },
+    {
+      "id": "tmdb",
+      "group": "public",
+      "blurb": "Movie search and trailers in vanilla JS. `Parcel`"
+    },
+    {
+      "id": "icecream",
+      "group": "public",
+      "blurb": "Mobile-first landing page. `SASS` `BEM`"
+    },
+    {
+      "id": "webstudio",
+      "group": "public",
+      "blurb": "Two-page agency site with a portfolio. `SASS`"
+    },
+    {
+      "id": "projekt-c-hotel",
+      "group": "public",
+      "blurb": "Team project: hotel booking site. `TypeScript`"
+    },
+    {
+      "id": "damreboot",
+      "group": "private",
+      "blurb": "Offer site, client portal with CRM, CV portfolio. `Next.js` `MongoDB`"
+    },
+    {
+      "id": "proffico",
+      "group": "private",
+      "blurb": "SCADA/HMI telemetry and GIS apps to NIS2. `React` `TypeScript`",
+      "title": "Proffico",
+      "tag": "Critical infra",
+      "visibility": "private",
+      "color": ["#38bdf8", "#0969da"]
+    },
+    {
+      "id": "rikigo",
+      "group": "private",
+      "blurb": "Cargo marketplace on a state machine and ledger. `PostgreSQL`"
+    },
+    {
+      "id": "czarymary",
+      "group": "private",
+      "blurb": "Optical salon site, Lighthouse 100. `Next.js`"
+    },
+    {
+      "id": "glazurnicze",
+      "group": "private",
+      "blurb": "Renovation lead-gen site, 100/100/100. `Next.js` `Zod`"
+    },
+    {
+      "id": "karcar",
+      "group": "private",
+      "blurb": "Premium-car workshop, static export. `Next.js`"
+    },
+    {
+      "id": "souler",
+      "group": "private",
+      "blurb": "Fashion portfolio, no tracking, i18n. `Next.js`"
+    },
+    {
+      "id": "ui-components",
+      "group": "private",
+      "blurb": "Private library of React components. `React` `GSAP`"
+    }
   ]
 }
