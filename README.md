@@ -147,11 +147,6 @@ const stack = {
 
 </details>
 
-<details open>
-<summary><strong>GitHub Activity</strong> — contributions and languages</summary>
-
-<br>
-
 <p>
   <picture>
     <source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/stats/overview-dark.svg" width="600">
@@ -168,8 +163,6 @@ const stack = {
     <img src="img/stats/languages-dark.svg" alt="Most used languages by code size" width="49.7%">
   </picture>
 </p>
-
-</details>
 
 <br>
 
