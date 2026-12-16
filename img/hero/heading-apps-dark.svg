@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="237" height="42" viewBox="0 0 237 42" role="img" aria-label="Apps &amp; Experiments">
+<title>Apps &amp; Experiments</title>
+<defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6" stop-opacity="0.26"/><stop offset="1" stop-color="#f472b6" stop-opacity="0.06"/></linearGradient></defs>
+<rect x=".75" y="6.75" width="28.5" height="28.5" rx="8.5" fill="url(#t)" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(6.75 12.75) scale(0.6875)" fill="none" stroke="#f472b6" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v6l-5.2 9.2A1.9 1.9 0 0 0 6.5 21h11a1.9 1.9 0 0 0 1.7-2.8L14 9V3"/><path d="M7.4 15h9.2"/></g>
+<text x="44" y="27.5" textLength="191" lengthAdjust="spacing" style="font:600 20px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#f0f6fc">Apps &amp; Experiments</text>
+</svg>
