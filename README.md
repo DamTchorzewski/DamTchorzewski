@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/banner/damreboot-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="img/banner/damreboot-light.svg">
-  <img src="img/banner/damreboot-dark.svg" alt="DamReboot: Full-Stack Developer. Frontend, architecture, backend, DevOps." width="100%">
+  <img src="img/banner/damreboot-dark.svg" alt="DamReboot: frontend, architecture, backend, DevOps." width="100%">
 </picture>
 
 ### Hi, I'm Damian 👋
