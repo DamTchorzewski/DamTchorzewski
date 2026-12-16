@@ -20,54 +20,18 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 ## Selected Work
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DamTchorzewski/browser-screen-recorder"><img src="img/work/framecraft.webp" alt="FrameCraft: Browser video studio" width="100%"></a><br>
-      <strong>FrameCraft</strong> · <sub>Browser video studio</sub><br>
-      <sub>Screen recordings with auto-zoom and blur, encoded locally.</sub><br>
-      <sub><code>Vue 3</code> <code>TypeScript</code> <code>WebCodecs</code></sub><br>
-      <sub><a href="https://framecraft.damreboot.pl">Live</a> · <a href="https://github.com/DamTchorzewski/browser-screen-recorder">Repo</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DamTchorzewski/user-management-dashboard"><img src="img/work/rolegate.webp" alt="Rolegate: Identity & access" width="100%"></a><br>
-      <strong>Rolegate</strong> · <sub>Identity & access</sub><br>
-      <sub>Self-hosted users, roles, passkeys and an audit log.</sub><br>
-      <sub><code>NestJS</code> <code>React</code> <code>PostgreSQL</code></sub><br>
-      <sub><a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Deploy</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard">Repo</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault"><img src="img/work/ownledger.webp" alt="OwnLedger: Documents & local AI" width="100%"></a><br>
-      <strong>OwnLedger</strong> · <sub>Documents & local AI</sub><br>
-      <sub>Receipts to searchable records with OCR and local AI.</sub><br>
-      <sub><code>Spring Boot</code> <code>Vue 3</code> <code>PostgreSQL</code></sub><br>
-      <sub><a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">Deploy</a> · <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault">Repo</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DamTchorzewski/net-worth-planner"><img src="img/work/wealthlab.webp" alt="WealthLab: Financial planning" width="100%"></a><br>
-      <strong>WealthLab</strong> · <sub>Financial planning</sub><br>
-      <sub>Net-worth paths and Monte Carlo stress tests in the browser.</sub><br>
-      <sub><code>Angular</code> <code>TypeScript</code> <code>ECharts</code></sub><br>
-      <sub><a href="https://wealthlab.damreboot.pl">Live</a> · <a href="https://github.com/DamTchorzewski/net-worth-planner">Repo</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DamTchorzewski/game-save-backup"><img src="img/work/savevault.webp" alt="SaveVault: Desktop app" width="100%"></a><br>
-      <strong>SaveVault</strong> · <sub>Desktop app</sub><br>
-      <sub>Versioned, deduplicated game saves with a corruption guard.</sub><br>
-      <sub><code>C#</code> <code>.NET 10</code> <code>Avalonia</code></sub><br>
-      <sub><a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">Download</a> · <a href="https://github.com/DamTchorzewski/game-save-backup">Repo</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/DamTchorzewski/markdown-notes"><img src="img/work/notewright.webp" alt="Notewright: Desktop app" width="100%"></a><br>
-      <strong>Notewright</strong> · <sub>Desktop app</sub><br>
-      <sub>Markdown notes on your disk with links, Kanban and encryption.</sub><br>
-      <sub><code>Tauri 2</code> <code>Rust</code> <code>React</code></sub><br>
-      <sub><a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes">Repo</a></sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/DamTchorzewski/browser-screen-recorder"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-framecraft-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-framecraft-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-framecraft-dark.svg"><img src="img/cards/work-framecraft-light.svg" alt="FrameCraft (Browser video studio): Screen recordings with auto-zoom and blur, encoded locally. Stack: Vue 3, TypeScript, WebCodecs. Opens the repository." width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/user-management-dashboard"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-rolegate-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-rolegate-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-rolegate-dark.svg"><img src="img/cards/work-rolegate-light.svg" alt="Rolegate (Identity &amp; access): Self-hosted users, roles, passkeys and an audit log. Stack: NestJS, React, PostgreSQL. Opens the repository." width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-ownledger-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-ownledger-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-ownledger-dark.svg"><img src="img/cards/work-ownledger-light.svg" alt="OwnLedger (Local AI): Receipts become searchable records with OCR and local AI. Stack: Spring Boot, Vue 3, PostgreSQL. Opens the repository." width="32.6%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/DamTchorzewski/net-worth-planner"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-wealthlab-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-wealthlab-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-wealthlab-dark.svg"><img src="img/cards/work-wealthlab-light.svg" alt="WealthLab (Planning): Net-worth paths and Monte Carlo stress tests in the browser. Stack: Angular, TypeScript, ECharts. Opens the repository." width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/game-save-backup"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-savevault-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-savevault-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-savevault-dark.svg"><img src="img/cards/work-savevault-light.svg" alt="SaveVault (Desktop app): Versioned, deduplicated game saves with a corruption guard. Stack: C#, .NET 10, Avalonia. Opens the repository." width="32.6%"></picture></a>
+  <a href="https://github.com/DamTchorzewski/markdown-notes"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-notewright-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-notewright-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-notewright-dark.svg"><img src="img/cards/work-notewright-light.svg" alt="Notewright (Desktop app): Markdown notes on your disk with wiki links and encryption. Stack: Tauri 2, Rust, React. Opens the repository." width="32.6%"></picture></a>
+</p>
+
+<p align="center"><sub><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</sub></p>
 
 ---
 
