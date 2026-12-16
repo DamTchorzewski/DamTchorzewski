@@ -659,156 +659,214 @@
     {
       "id": "wealthlab",
       "group": "public",
-      "blurb": "Net-worth planner with Monte Carlo stress tests. `Angular`"
+      "blurb": "Net-worth planner with Monte Carlo stress tests. `Angular`",
+      "title": "WealthLab",
+      "tag": "Net-worth planner"
     },
     {
       "id": "circlewise",
       "group": "public",
-      "blurb": "Local-first personal CRM with reminders. `React` `Dexie`"
+      "blurb": "Local-first personal CRM with reminders. `React` `Dexie`",
+      "title": "Circlewise",
+      "tag": "Personal CRM"
     },
     {
       "id": "footmark",
       "group": "public",
-      "blurb": "E-mail signatures for Gmail and Outlook. `React` `PWA`"
+      "blurb": "E-mail signatures for Gmail and Outlook. `React` `PWA`",
+      "title": "Footmark",
+      "tag": "E-mail signatures"
     },
     {
       "id": "calqo",
       "group": "public",
-      "blurb": "Calculator with exact decimals and graphs. `Svelte 5`"
+      "blurb": "Calculator with exact decimals and graphs. `Svelte 5`",
+      "title": "Calqo",
+      "tag": "Calculator"
     },
     {
       "id": "notewright",
       "group": "public",
-      "blurb": "Markdown notes with wiki links and Kanban. `Tauri` `Rust`"
+      "blurb": "Markdown notes with wiki links and Kanban. `Tauri` `Rust`",
+      "title": "Notewright",
+      "tag": "Markdown notes"
     },
     {
       "id": "finance-tracker",
       "group": "public",
-      "blurb": "Finance PWA: accounts, budgets, goals. `React 19` `Firebase`"
+      "blurb": "Finance PWA: accounts, budgets, goals. `React 19` `Firebase`",
+      "title": "Piggo",
+      "tag": "Finance app"
     },
     {
       "id": "finance-tracker-api",
       "group": "public",
-      "blurb": "Typed REST API on Cloud Run. `Hono` `Zod`"
+      "blurb": "Typed REST API on Cloud Run. `Hono` `Zod`",
+      "title": "Piggo API",
+      "tag": "REST API"
     },
     {
       "id": "movie-discovery",
       "group": "public",
-      "blurb": "Movie discovery on TMDB with a watchlist. `React`"
+      "blurb": "Movie discovery on TMDB with a watchlist. `React`",
+      "title": "Frame",
+      "tag": "Movie discovery"
     },
     {
       "id": "character-wiki-explorer",
       "group": "public",
-      "blurb": "Rick and Morty fan wiki, instant search. `Astro`"
+      "blurb": "Rick and Morty fan wiki, instant search. `Astro`",
+      "title": "Rick and Morty Wiki",
+      "tag": "Fan wiki"
     },
     {
       "id": "wallet",
       "group": "public",
-      "blurb": "Income and expense tracker with charts. `Redux Toolkit`"
+      "blurb": "Income and expense tracker with charts. `Redux Toolkit`",
+      "title": "Wallet",
+      "tag": "Finance app"
     },
     {
       "id": "pfm-api",
       "group": "public",
-      "blurb": "REST API with Firebase Auth and Swagger. `Express`"
+      "blurb": "REST API with Firebase Auth and Swagger. `Express`",
+      "title": "Wallet API",
+      "tag": "REST API"
     },
     {
       "id": "float64converter",
       "group": "public",
-      "blurb": "Step-by-step IEEE 754 conversion. `C#` `xUnit`"
+      "blurb": "Step-by-step IEEE 754 conversion. `C#` `xUnit`",
+      "title": "Float64Converter",
+      "tag": "IEEE 754 simulator"
     },
     {
       "id": "cafecontrol",
       "group": "public",
-      "blurb": "Console cafe system with sales stats. `Java`"
+      "blurb": "Console cafe system with sales stats. `Java`",
+      "title": "CafeControl",
+      "tag": "Console app"
     },
     {
       "id": "id-verification",
       "group": "public",
-      "blurb": "ID check: OCR, country match, faces. `Python` `OpenCV`"
+      "blurb": "ID check: OCR, country match, faces. `Python` `OpenCV`",
+      "title": "ID Verification",
+      "tag": "OCR + vision"
     },
     {
       "id": "next-word-prediction",
       "group": "public",
-      "blurb": "LSTM that suggests the next word. `PyTorch`"
+      "blurb": "LSTM that suggests the next word. `PyTorch`",
+      "title": "Next Word Prediction",
+      "tag": "Language model"
     },
     {
       "id": "creative-agency-website",
       "group": "public",
-      "blurb": "Scroll-driven agency site. `Astro` `GSAP`"
+      "blurb": "Scroll-driven agency site. `Astro` `GSAP`",
+      "title": "Nord Studio",
+      "tag": "Agency site"
     },
     {
       "id": "gelato-brand-website",
       "group": "public",
-      "blurb": "Scroll-driven gelato brand, WCAG 2.2 AA. `Astro` `GSAP`"
+      "blurb": "Scroll-driven gelato brand, WCAG 2.2 AA. `Astro` `GSAP`",
+      "title": "Velluto",
+      "tag": "Brand site"
     },
     {
       "id": "portfolio-website-template",
       "group": "public",
-      "blurb": "Portfolio from one typed content file. `Astro`"
+      "blurb": "Portfolio from one typed content file. `Astro`",
+      "title": "Portfolio Template",
+      "tag": "Portfolio site"
     },
     {
       "id": "tmdb",
       "group": "public",
-      "blurb": "Movie search and trailers in vanilla JS. `Parcel`"
+      "blurb": "Movie search and trailers in vanilla JS. `Parcel`",
+      "title": "Filmoteka",
+      "tag": "Movie browser"
     },
     {
       "id": "icecream",
       "group": "public",
-      "blurb": "Mobile-first landing page. `SASS` `BEM`"
+      "blurb": "Mobile-first landing page. `SASS` `BEM`",
+      "title": "IceCream Delights",
+      "tag": "Landing page"
     },
     {
       "id": "webstudio",
       "group": "public",
-      "blurb": "Two-page agency site with a portfolio. `SASS`"
+      "blurb": "Two-page agency site with a portfolio. `SASS`",
+      "title": "WebStudio",
+      "tag": "Agency site"
     },
     {
       "id": "projekt-c-hotel",
       "group": "public",
-      "blurb": "Team project: hotel booking site. `TypeScript`"
+      "blurb": "Team project: hotel booking site. `TypeScript`",
+      "title": "Hotel C",
+      "tag": "Team project"
     },
     {
       "id": "damreboot",
       "group": "private",
-      "blurb": "Offer site, client portal with CRM, CV portfolio. `Next.js` `MongoDB`"
+      "blurb": "Offer site, client portal with CRM, CV portfolio. `Next.js` `MongoDB`",
+      "title": "DamReboot",
+      "tag": "Company platform"
     },
     {
       "id": "proffico",
       "group": "private",
       "blurb": "SCADA/HMI telemetry and GIS apps to NIS2. `React` `TypeScript`",
       "title": "Proffico",
-      "tag": "Critical infra",
+      "tag": "Critical infrastructure",
       "visibility": "private",
       "color": ["#38bdf8", "#0969da"]
     },
     {
       "id": "rikigo",
       "group": "private",
-      "blurb": "Cargo marketplace on a state machine and ledger. `PostgreSQL`"
+      "blurb": "Cargo marketplace on a state machine and ledger. `PostgreSQL`",
+      "title": "RikiGo",
+      "tag": "Cargo marketplace"
     },
     {
       "id": "czarymary",
       "group": "private",
-      "blurb": "Optical salon site, Lighthouse 100. `Next.js`"
+      "blurb": "Optical salon site, Lighthouse 100. `Next.js`",
+      "title": "Czarymary Okulary",
+      "tag": "Optical salon"
     },
     {
       "id": "glazurnicze",
       "group": "private",
-      "blurb": "Renovation lead-gen site, 100/100/100. `Next.js` `Zod`"
+      "blurb": "Renovation lead-gen site, 100/100/100. `Next.js` `Zod`",
+      "title": "Pogotowie Glazurnicze",
+      "tag": "Renovation firm"
     },
     {
       "id": "karcar",
       "group": "private",
-      "blurb": "Premium-car workshop, static export. `Next.js`"
+      "blurb": "Premium-car workshop, static export. `Next.js`",
+      "title": "KarCar Service",
+      "tag": "Car workshop"
     },
     {
       "id": "souler",
       "group": "private",
-      "blurb": "Fashion portfolio, no tracking, i18n. `Next.js`"
+      "blurb": "Fashion portfolio, no tracking, i18n. `Next.js`",
+      "title": "Souler",
+      "tag": "Fashion portfolio"
     },
     {
       "id": "ui-components",
       "group": "private",
-      "blurb": "Private library of React components. `React` `GSAP`"
+      "blurb": "Private library of React components. `React` `GSAP`",
+      "title": "UI Components",
+      "tag": "Component library"
     }
   ]
 }
