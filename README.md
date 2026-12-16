@@ -37,8 +37,6 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
   <a href="https://github.com/DamTchorzewski/markdown-notes"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/work-notewright-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/work-notewright-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/work-notewright-dark.svg"><img src="img/cards/work-notewright-light.svg" alt="Notewright (Markdown notes). Stack: Tauri 2, Rust, React." width="32.6%"></picture></a>
 </p>
 
-<p align="center"><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</p>
-
 ---
 
 <details>
