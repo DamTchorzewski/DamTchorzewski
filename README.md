@@ -16,6 +16,12 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 - **Core focus** — scalable system architecture, type-safe APIs, real-time interfaces, and `Docker` / `CI/CD` production workflows.
 - **Open to** — Full-Stack / Frontend roles (B2B / contract) in product teams and custom engineering projects. [Get in touch →](mailto:damianchabracki@gmail.com)
 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/experience-dark.svg"><img src="img/badges/experience-light.svg" alt="Commercial experience since 2023, 4+ years coding" height="34"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-dark.svg"><img src="img/badges/views-light.svg" alt="Profile views" height="34"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-dark.svg"><img src="img/stats/stars-light.svg" alt="Stars earned" height="34"></picture><img src="https://komarev.com/ghpvc/?username=DamTchorzewski&label=&color=3fb6d6&style=flat-square" alt="" width="0" height="0">
+</p>
+
 ---
 
 ## Selected Work

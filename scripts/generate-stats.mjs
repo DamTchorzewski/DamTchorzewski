@@ -322,6 +322,39 @@ ${items}`;
 
 // ---------- main ----------
 // In Actions without the owner token the cards would drop private work - keep the committed ones instead.
+// "Stars earned" badge next to the experience and views badges of README.md (same look as img/badges/views-*.svg)
+const BADGE_THEMES = {
+  dark: { left: "#0d1117", border: "#30363d", label: "#6ea8ff", value: "#06121f", right: "#3fb6d6" },
+  light: { left: "#ffffff", border: "#d0d7de", label: "#2f5fb3", value: "#06121f", right: "#3fb6d6" },
+};
+function starsBadge(c, count) {
+  const CELL = 7.1;
+  const value = count.toLocaleString("en-US");
+  const labelText = "STARS EARNED";
+  const lw = Math.round(34 + labelText.length * CELL + 14);
+  const vw = Math.max(56, Math.round(value.length * CELL + 28));
+  const W = lw + vw;
+  const valueW = Math.round(value.length * CELL);
+  const valueX = (lw + (vw - (valueW - 0.6)) / 2).toFixed(1);
+  const a11y = `Stars earned: ${value}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="34" viewBox="0 0 ${W} 34" role="img" aria-label="${a11y}">
+<title>${a11y}</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.6px}
+</style>
+<clipPath id="r"><rect width="${W}" height="34" rx="6"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="${lw}" height="34" fill="${c.left}"/>
+<rect x="${lw}" width="${vw}" height="34" fill="${c.right}"/>
+</g>
+<rect x=".5" y=".5" width="${W - 1}" height="33" rx="5.5" fill="none" stroke="${c.border}"/>
+<svg x="12" y="10" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="${c.label}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5-4.9-4.5 6.6-.8z"/></svg>
+<text x="34" y="21" textLength="${Math.round(labelText.length * CELL)}" lengthAdjust="spacing" style="fill:${c.label}">${labelText}</text>
+<text x="${valueX}" y="21" textLength="${valueW}" lengthAdjust="spacing" style="fill:${c.value}">${value}</text>
+</svg>
+`;
+}
+
 if (process.env.GITHUB_ACTIONS && !process.env.STATS_TOKEN && process.env.STATS_PUBLIC_ONLY !== "1") {
   console.warn("STATS_TOKEN secret is not set - keeping the existing cards (set STATS_PUBLIC_ONLY=1 to allow public-only).");
   process.exit(0);
@@ -348,6 +381,7 @@ for (const [name, c] of Object.entries(THEMES)) {
   writeFileSync(join(OUT, `overview-${name}.svg`), overviewCard(c, stats));
   writeFileSync(join(OUT, `languages-${name}.svg`), languagesCard(c, stats));
 }
+for (const [name, c] of Object.entries(BADGE_THEMES)) writeFileSync(join(OUT, `stars-${name}.svg`), starsBadge(c, stats.stars));
 console.log(
   `repos ${stats.repos}, stars ${stats.stars}, contributions ${stats.contributions}, streak ${st.current}/${st.longest}, best ${st.best}, languages ${stats.languages.length} (${counted} repos)`,
 );
