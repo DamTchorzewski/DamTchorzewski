@@ -42,8 +42,29 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 <p align="center"><b>Try it:</b> <a href="https://framecraft.damreboot.pl">FrameCraft live</a> · <a href="https://wealthlab.damreboot.pl">WealthLab live</a> · <a href="https://github.com/DamTchorzewski/game-save-backup/releases/latest">SaveVault download</a> · <a href="https://github.com/DamTchorzewski/markdown-notes/releases/latest">Notewright download</a> · <a href="https://github.com/DamTchorzewski/user-management-dashboard/blob/main/docs/deployment.md">Rolegate</a> and <a href="https://github.com/DamTchorzewski/self-hosted-receipt-vault/blob/main/docs/deployment.md">OwnLedger</a> self-hosted with Docker</p>
 
+<p align="right"><a href="#public-projects"><b>See more projects (22) →</b></a></p>
+
+---
+
 <details>
-<summary><strong>See more</strong> — Open Source & Public Projects (22)</summary>
+<summary><strong>Engineering Focus</strong> — click to expand</summary>
+
+<br>
+
+| Domain | Production Scope |
+| :--- | :--- |
+| **Frontend & Cross-Platform** | Web apps in `React`, `Next.js`, `Vue 3`, `Angular` and `Svelte 5`; content sites in `Astro` with `GSAP` scroll animation; desktop in `Tauri` / `Electron` / `Avalonia`, mobile in `React Native`; accessibility (`WCAG 2.2 AA`) |
+| **Backend, APIs & Data** | Contract-first, type-safe APIs (`Node.js`, `NestJS`, `Hono`, `Spring Boot`, `Python`, `C#`), `PostgreSQL` / `MongoDB` modeling with `Prisma` / `Drizzle`, state machines, double-entry ledgers |
+| **Architecture & Security** | Multi-tenant platforms, modular monoliths, `RBAC` in the API layer, `S3`-compatible storage, `NIS2` security by design |
+| **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), local LLMs with `Spring AI` / `Ollama`, in-browser video with `WebCodecs` / `WebGL2`, GIS maps, SCADA/HMI telemetry |
+| **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
+
+</details>
+
+<a id="public-projects"></a>
+
+<details>
+<summary><strong>Open Source & Public Projects (22)</strong> — click to expand</summary>
 
 <br>
 
@@ -85,23 +106,6 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 <p>
   <a href="https://github.com/DamTchorzewski/projekt-c-hotel"><picture><source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/cards/mini-projekt-c-hotel-dark.svg" width="600"><source media="(max-width: 600px)" srcset="img/cards/mini-projekt-c-hotel-light.svg" width="600"><source media="(prefers-color-scheme: dark)" srcset="img/cards/mini-projekt-c-hotel-dark.svg"><img src="img/cards/mini-projekt-c-hotel-light.svg" alt="Hotel C (Team project). Stack: TypeScript." width="32.6%"></picture></a>
 </p>
-
-</details>
-
----
-
-<details>
-<summary><strong>Engineering Focus</strong> — click to expand</summary>
-
-<br>
-
-| Domain | Production Scope |
-| :--- | :--- |
-| **Frontend & Cross-Platform** | Web apps in `React`, `Next.js`, `Vue 3`, `Angular` and `Svelte 5`; content sites in `Astro` with `GSAP` scroll animation; desktop in `Tauri` / `Electron` / `Avalonia`, mobile in `React Native`; accessibility (`WCAG 2.2 AA`) |
-| **Backend, APIs & Data** | Contract-first, type-safe APIs (`Node.js`, `NestJS`, `Hono`, `Spring Boot`, `Python`, `C#`), `PostgreSQL` / `MongoDB` modeling with `Prisma` / `Drizzle`, state machines, double-entry ledgers |
-| **Architecture & Security** | Multi-tenant platforms, modular monoliths, `RBAC` in the API layer, `S3`-compatible storage, `NIS2` security by design |
-| **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), local LLMs with `Spring AI` / `Ollama`, in-browser video with `WebCodecs` / `WebGL2`, GIS maps, SCADA/HMI telemetry |
-| **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
 
 </details>
 
