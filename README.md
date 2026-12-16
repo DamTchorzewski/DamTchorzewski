@@ -13,8 +13,6 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 - **Recent: Proffico** (2025–2026) — NIS2 critical-infrastructure software: `SCADA/HMI` telemetry, field-technician apps, and GIS tools.
 - **Open to** — Full-Stack / Frontend roles (B2B / contract) in product teams and custom engineering projects. [Portfolio & CV →](https://cv.damreboot.pl)
 
-**[LinkedIn](https://www.linkedin.com/in/damian-tchorzewski-3b2388275/)** · **[E-mail](mailto:damianchabracki@gmail.com)**
-
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/views-pill-dark.svg"><img src="img/badges/views-pill-light.svg" alt="Profile views" height="28"></picture>
   <a href="https://github.com/DamTchorzewski?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/stats/stars-pill-dark.svg"><img src="img/stats/stars-pill-light.svg" alt="Stars earned" height="28"></picture></a>
