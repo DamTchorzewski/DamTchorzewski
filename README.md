@@ -65,10 +65,10 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 | Domain | Production Scope |
 | :--- | :--- |
-| **Frontend & Cross-Platform** | Web, desktop, and mobile apps (`React`, `Next.js`, `TypeScript`, `Electron`, `React Native`), real-time UIs, accessibility (`WCAG 2.2 AA`) |
-| **Backend, APIs & Data** | Contract-first, type-safe APIs (`Node.js`, `NestJS`, `Python`, `C#`), `PostgreSQL` / `MongoDB` modeling, state machines, double-entry ledgers |
+| **Frontend & Cross-Platform** | Web apps in `React`, `Next.js`, `Vue 3`, `Angular` and `Svelte 5`; content sites in `Astro` with `GSAP` scroll animation; desktop in `Tauri` / `Electron` / `Avalonia`, mobile in `React Native`; accessibility (`WCAG 2.2 AA`) |
+| **Backend, APIs & Data** | Contract-first, type-safe APIs (`Node.js`, `NestJS`, `Hono`, `Spring Boot`, `Python`, `C#`), `PostgreSQL` / `MongoDB` modeling with `Prisma` / `Drizzle`, state machines, double-entry ledgers |
 | **Architecture & Security** | Multi-tenant platforms, modular monoliths, `RBAC` in the API layer, `S3`-compatible storage, `NIS2` security by design |
-| **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), GIS maps, SCADA/HMI telemetry |
+| **Applied AI & Complex Domains** | Python AI services (KYC document verification, real-time text autocompletion), local LLMs with `Spring AI` / `Ollama`, in-browser video with `WebCodecs` / `WebGL2`, GIS maps, SCADA/HMI telemetry |
 | **Cloud, DevOps & Delivery** | `Docker`, `Nginx`, `GitHub Actions` CI/CD, automated tests (`Jest`, `Vitest`, `Playwright`), `Azure` / Linux VPS, `Grafana` |
 
 ---
@@ -130,15 +130,52 @@ Full-Stack Software Engineer building production web, desktop, and mobile applic
 
 ```ts
 const stack = {
-  frontend: ["TypeScript", "React 18/19", "Next.js (SSR/SSG)", "React Native", "Electron", "Tailwind CSS",
-             "TanStack Query", "Redux Toolkit", "Zustand", "Apache ECharts", "Mapbox GL"],
-  backend:  ["Node.js", "NestJS", "Express", "Python", "C#", ".NET", "Java", "OpenAPI / Swagger", "Auth.js / JWT"],
-  data:     ["PostgreSQL", "MongoDB", "Prisma ORM", "SQL", "S3-compatible storage", "Firebase"],
-  devops:   ["Docker & Compose", "GitHub Actions", "Turborepo", "Nginx", "Microsoft Azure", "Grafana", "Linux VPS"],
-  ai:       ["Pandas", "NumPy", "PyTorch", "OpenCV", "Claude Code", "Gemini"],
+  languages: ["TypeScript", "JavaScript", "Python", "C#", "Java", "Rust", "SQL", "PHP", "HTML5", "CSS3", "Sass"],
+  frontend:  ["React 18/19", "Next.js (SSR/SSG)", "Astro", "Vue 3", "Angular", "Svelte 5", "Tailwind CSS", "shadcn/ui",
+              "GSAP", "Lenis", "TanStack Query", "Redux Toolkit", "Zustand", "Pinia", "Apache ECharts", "Mapbox GL", "BEM"],
+  mobileAndDesktop: ["React Native", "Electron.js", "Tauri 2", "Avalonia", ".NET 10", "PWA"],
+  backend:   ["Node.js", "NestJS", "Express.js", "Hono", "Spring Boot", "Spring AI", "Zod", "OpenAPI / Swagger", "Auth.js / JWT"],
+  data:      ["PostgreSQL", "MongoDB", "MySQL", "Prisma ORM", "Drizzle ORM", "SQLite", "IndexedDB / Dexie",
+              "S3-compatible storage", "Firebase / Firestore"],
+  browser:   ["WebCodecs", "WebGL2", "Web Workers", "Service Workers"],
+  ai:        ["Pandas", "NumPy", "PyTorch", "OpenCV", "Tesseract", "Ollama", "Claude Code CLI", "Gemini"],
+  testing:   ["Vitest", "Jest", "Playwright", "Testing Library", "axe-core", "xUnit", "JUnit 5", "Storybook"],
+  devops:    ["Docker & Compose", "GitHub Actions (CI/CD)", "Turborepo", "pnpm", "Nginx Reverse Proxy", "Caddy",
+              "Microsoft Azure", "Google Cloud Run", "Grafana", "Linux VPS", "Lighthouse"],
 } as const;
 ```
 
-**Also used:** Git, GitHub Actions, VS Code, Claude Code, Gemini, Bash, Figma, HTML5, CSS3, shadcn/ui, Sass, BEM, Zod, npm, pnpm, Turborepo, Parcel, Webpack, Vite, MongoDB, Prisma, Docker, Firebase, Jest, Vitest, Playwright, Storybook, ESLint, Redux, Babel, Express, Insomnia, PHP, WordPress, MySQL, Slack, Trello.
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/cards/tools-terminal-dark.svg"><img src="img/cards/tools-terminal-light.svg" alt="npm ls --all: 46 languages and tools: Git, GitHub, GitHub Actions, VS Code, Claude Code, Claude, Gemini, Bash, Figma, HTML5, CSS3, shadcn/ui, Sass, BEM, Zod, npm, pnpm, Turborepo, Terminal, Parcel, Webpack, CodePen, Slack, Trello, Browserslist, Windows, BIOS, Office, Vite, MongoDB, Prisma, Docker, Firebase, Web3Forms, Jest, Vitest, Playwright, Storybook, ESLint, Redux, Babel, Express, Insomnia, PHP, WordPress, MySQL" width="100%"></picture>
 
 </details>
+
+---
+
+## GitHub Activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/stats/overview-dark.svg" width="600">
+    <source media="(max-width: 600px)" srcset="img/stats/overview-light.svg" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="img/stats/overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="img/stats/overview-light.svg">
+    <img src="img/stats/overview-dark.svg" alt="GitHub activity: contributions, repositories, stars, streaks and the last 12 months" width="49.7%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme:dark) and (max-width: 600px)" srcset="img/stats/languages-dark.svg" width="600">
+    <source media="(max-width: 600px)" srcset="img/stats/languages-light.svg" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="img/stats/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="img/stats/languages-light.svg">
+    <img src="img/stats/languages-dark.svg" alt="Most used languages by code size" width="49.7%">
+  </picture>
+</p>
+
+---
+
+<p align="center"><a href="https://damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/company-dark.svg"><img src="img/badges/company-light.svg" alt="damreboot.pl: company website" height="36"></picture></a><a href="https://cv.damreboot.pl"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/cv-dark.svg"><img src="img/badges/cv-light.svg" alt="CV portal: portfolio and CV" height="36"></picture></a><a href="https://www.linkedin.com/in/damian-tchorzewski-3b2388275/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/linkedin-dark.svg"><img src="img/badges/linkedin-light.svg" alt="LinkedIn: let's connect" height="36"></picture></a><a href="mailto:damianchabracki@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/badges/email-dark.svg"><img src="img/badges/email-light.svg" alt="E-mail: write to me" height="36"></picture></a></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="img/icons/engineered-dark.svg"><img src="img/icons/engineered-light.svg" alt="" height="33" align="middle"></picture> Engineered by <b>Damian Chabracki</b> (DamReboot IT)
+</p>
